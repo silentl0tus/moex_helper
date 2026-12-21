@@ -1,531 +1,531 @@
 {
   "AFKS": {
-    "score": 0.24,
-    "pos_words": 10,
-    "neg_words": 6,
-    "posts_analyzed": 29,
-    "has_recent_posts": true,
-    "timestamp": 1797871026.1787465
-  },
-  "AFLT": {
-    "score": 0.68,
-    "pos_words": 28,
-    "neg_words": 5,
-    "posts_analyzed": 29,
-    "has_recent_posts": true,
-    "timestamp": 1797871028.1050766
-  },
-  "ALRS": {
-    "score": 0.0,
-    "pos_words": 10,
-    "neg_words": 10,
-    "posts_analyzed": 29,
-    "has_recent_posts": true,
-    "timestamp": 1797871029.494196
-  },
-  "AQUA": {
-    "score": 0.27,
-    "pos_words": 9,
-    "neg_words": 5,
-    "posts_analyzed": 28,
-    "has_recent_posts": true,
-    "timestamp": 1797871030.7848816
-  },
-  "ASTR": {
-    "score": 0.64,
-    "pos_words": 11,
-    "neg_words": 2,
-    "posts_analyzed": 29,
-    "has_recent_posts": true,
-    "timestamp": 1797871032.0042653
-  },
-  "BANE": {
-    "score": 0.94,
-    "pos_words": 16,
-    "neg_words": 0,
-    "posts_analyzed": 29,
-    "has_recent_posts": true,
-    "timestamp": 1797871033.447476
-  },
-  "BELU": {
-    "score": 0.0,
-    "pos_words": 3,
-    "neg_words": 3,
-    "posts_analyzed": 14,
-    "has_recent_posts": true,
-    "timestamp": 1797871036.02513
-  },
-  "BSPB": {
-    "score": 0.55,
-    "pos_words": 32,
-    "neg_words": 9,
-    "posts_analyzed": 28,
-    "has_recent_posts": true,
-    "timestamp": 1797871037.8751233
-  },
-  "CBOM": {
-    "score": 0.62,
-    "pos_words": 6,
-    "neg_words": 1,
-    "posts_analyzed": 15,
-    "has_recent_posts": true,
-    "timestamp": 1797871039.0341673
-  },
-  "CHMF": {
-    "score": 0.08,
-    "pos_words": 6,
-    "neg_words": 5,
-    "posts_analyzed": 29,
-    "has_recent_posts": true,
-    "timestamp": 1797871040.3545415
-  },
-  "CNRU": {
-    "score": 0.71,
-    "pos_words": 14,
-    "neg_words": 2,
-    "posts_analyzed": 29,
-    "has_recent_posts": true,
-    "timestamp": 1797871043.2384424
-  },
-  "DATA": {
-    "score": 0.3,
-    "pos_words": 19,
-    "neg_words": 10,
-    "posts_analyzed": 29,
-    "has_recent_posts": true,
-    "timestamp": 1797871044.5959551
-  },
-  "DIAS": {
-    "score": 0.7,
-    "pos_words": 8,
-    "neg_words": 1,
-    "posts_analyzed": 29,
-    "has_recent_posts": true,
-    "timestamp": 1797871045.829623
-  },
-  "DOMRF": {
-    "score": 0.8,
-    "pos_words": 13,
-    "neg_words": 1,
-    "posts_analyzed": 29,
-    "has_recent_posts": true,
-    "timestamp": 1797871047.1218653
-  },
-  "ENPG": {
-    "score": 0.29,
-    "pos_words": 4,
-    "neg_words": 2,
-    "posts_analyzed": 16,
-    "has_recent_posts": true,
-    "timestamp": 1797871048.4417455
-  },
-  "FEES": {
-    "score": 0.5,
-    "pos_words": 7,
-    "neg_words": 2,
-    "posts_analyzed": 28,
-    "has_recent_posts": true,
-    "timestamp": 1797871049.5706468
-  },
-  "FLOT": {
-    "score": -0.46,
-    "pos_words": 3,
-    "neg_words": 9,
-    "posts_analyzed": 29,
-    "has_recent_posts": true,
-    "timestamp": 1797871051.7465913
-  },
-  "GAZP": {
-    "score": 0.1,
-    "pos_words": 5,
-    "neg_words": 4,
-    "posts_analyzed": 29,
-    "has_recent_posts": true,
-    "timestamp": 1797871054.0887036
-  },
-  "HEAD": {
-    "score": 0.63,
-    "pos_words": 15,
-    "neg_words": 3,
-    "posts_analyzed": 29,
-    "has_recent_posts": true,
-    "timestamp": 1797871055.4264355
-  },
-  "HYDR": {
-    "score": 0.46,
-    "pos_words": 17,
-    "neg_words": 6,
-    "posts_analyzed": 29,
-    "has_recent_posts": true,
-    "timestamp": 1797871056.703289
-  },
-  "IRAO": {
-    "score": 0.5,
-    "pos_words": 28,
-    "neg_words": 9,
-    "posts_analyzed": 29,
-    "has_recent_posts": true,
-    "timestamp": 1797871057.8549137
-  },
-  "IVAT": {
-    "score": 0.89,
-    "pos_words": 8,
-    "neg_words": 0,
-    "posts_analyzed": 17,
-    "has_recent_posts": true,
-    "timestamp": 1797871059.5011039
-  },
-  "LKOH": {
-    "score": 0.29,
-    "pos_words": 4,
-    "neg_words": 2,
-    "posts_analyzed": 29,
-    "has_recent_posts": true,
-    "timestamp": 1797871060.6247785
-  },
-  "MAGN": {
-    "score": -0.27,
-    "pos_words": 5,
-    "neg_words": 9,
-    "posts_analyzed": 29,
-    "has_recent_posts": true,
-    "timestamp": 1797871061.8345451
-  },
-  "MDMG": {
-    "score": 0.86,
-    "pos_words": 6,
-    "neg_words": 0,
-    "posts_analyzed": 14,
-    "has_recent_posts": true,
-    "timestamp": 1797871063.2816653
-  },
-  "MGNT": {
-    "score": 0.06,
-    "pos_words": 9,
-    "neg_words": 8,
-    "posts_analyzed": 29,
-    "has_recent_posts": true,
-    "timestamp": 1797871064.795679
-  },
-  "MOEX": {
-    "score": 0.62,
-    "pos_words": 19,
-    "neg_words": 4,
-    "posts_analyzed": 29,
-    "has_recent_posts": true,
-    "timestamp": 1797871066.016796
-  },
-  "MTLR": {
-    "score": 0.38,
-    "pos_words": 14,
-    "neg_words": 6,
-    "posts_analyzed": 29,
-    "has_recent_posts": true,
-    "timestamp": 1797871067.118268
-  },
-  "MTSS": {
-    "score": 0.57,
-    "pos_words": 16,
-    "neg_words": 4,
-    "posts_analyzed": 29,
-    "has_recent_posts": true,
-    "timestamp": 1797871068.8056455
-  },
-  "NLMK": {
-    "score": -0.08,
-    "pos_words": 5,
-    "neg_words": 6,
-    "posts_analyzed": 22,
-    "has_recent_posts": true,
-    "timestamp": 1797871070.043322
-  },
-  "NMTP": {
-    "score": 0.4,
-    "pos_words": 3,
-    "neg_words": 1,
-    "posts_analyzed": 17,
-    "has_recent_posts": true,
-    "timestamp": 1797871071.2973692
-  },
-  "NVTK": {
-    "score": 0.7,
-    "pos_words": 8,
-    "neg_words": 1,
-    "posts_analyzed": 29,
-    "has_recent_posts": true,
-    "timestamp": 1797871072.4804192
-  },
-  "OZON": {
-    "score": 0.5,
-    "pos_words": 13,
-    "neg_words": 4,
-    "posts_analyzed": 29,
-    "has_recent_posts": true,
-    "timestamp": 1797871073.6627238
-  },
-  "OZPH": {
-    "score": 0.63,
-    "pos_words": 24,
-    "neg_words": 5,
-    "posts_analyzed": 29,
-    "has_recent_posts": true,
-    "timestamp": 1797871074.8808486
-  },
-  "PHOR": {
-    "score": 0.36,
-    "pos_words": 9,
-    "neg_words": 4,
-    "posts_analyzed": 29,
-    "has_recent_posts": true,
-    "timestamp": 1797871076.0860415
-  },
-  "PIKK": {
-    "score": 0.89,
-    "pos_words": 8,
-    "neg_words": 0,
-    "posts_analyzed": 19,
-    "has_recent_posts": true,
-    "timestamp": 1797871077.3369179
-  },
-  "PLZL": {
-    "score": 0.37,
-    "pos_words": 18,
-    "neg_words": 8,
-    "posts_analyzed": 28,
-    "has_recent_posts": true,
-    "timestamp": 1797871079.2564275
-  },
-  "POSI": {
-    "score": 0.27,
-    "pos_words": 9,
-    "neg_words": 5,
-    "posts_analyzed": 29,
-    "has_recent_posts": true,
-    "timestamp": 1797871080.3921807
-  },
-  "PRMD": {
-    "score": 0.74,
-    "pos_words": 23,
-    "neg_words": 3,
-    "posts_analyzed": 29,
-    "has_recent_posts": true,
-    "timestamp": 1797871082.1692352
-  },
-  "RAGR": {
-    "score": 0.7,
-    "pos_words": 8,
-    "neg_words": 1,
-    "posts_analyzed": 28,
-    "has_recent_posts": true,
-    "timestamp": 1797871083.4043376
-  },
-  "RENI": {
-    "score": 0.57,
-    "pos_words": 5,
-    "neg_words": 1,
-    "posts_analyzed": 29,
-    "has_recent_posts": true,
-    "timestamp": 1797871084.8469105
-  },
-  "RNFT": {
-    "score": -0.06,
-    "pos_words": 8,
-    "neg_words": 9,
-    "posts_analyzed": 26,
-    "has_recent_posts": true,
-    "timestamp": 1797871086.0700054
-  },
-  "ROSN": {
-    "score": 0.58,
-    "pos_words": 9,
-    "neg_words": 2,
-    "posts_analyzed": 29,
-    "has_recent_posts": true,
-    "timestamp": 1797871087.289308
-  },
-  "RTKM": {
-    "score": 0.5,
-    "pos_words": 4,
-    "neg_words": 1,
-    "posts_analyzed": 26,
-    "has_recent_posts": true,
-    "timestamp": 1797871092.1891806
-  },
-  "RUAL": {
-    "score": 0.15,
-    "pos_words": 11,
-    "neg_words": 8,
-    "posts_analyzed": 29,
-    "has_recent_posts": true,
-    "timestamp": 1797871093.6039205
-  },
-  "SBER": {
-    "score": 0.63,
-    "pos_words": 15,
-    "neg_words": 3,
-    "posts_analyzed": 29,
-    "has_recent_posts": true,
-    "timestamp": 1797871095.6925857
-  },
-  "SELG": {
-    "score": -0.06,
-    "pos_words": 7,
-    "neg_words": 8,
-    "posts_analyzed": 28,
-    "has_recent_posts": true,
-    "timestamp": 1797871097.9817915
-  },
-  "SFIN": {
-    "score": -0.08,
-    "pos_words": 5,
-    "neg_words": 6,
-    "posts_analyzed": 12,
-    "has_recent_posts": true,
-    "timestamp": 1797871099.6530104
-  },
-  "SGZH": {
-    "score": 0.3,
-    "pos_words": 6,
-    "neg_words": 3,
-    "posts_analyzed": 29,
-    "has_recent_posts": true,
-    "timestamp": 1797871102.1791875
-  },
-  "SIBN": {
-    "score": 0.65,
-    "pos_words": 21,
-    "neg_words": 4,
-    "posts_analyzed": 29,
-    "has_recent_posts": true,
-    "timestamp": 1797871103.5774148
-  },
-  "SMLT": {
-    "score": -0.44,
-    "pos_words": 2,
-    "neg_words": 6,
-    "posts_analyzed": 28,
-    "has_recent_posts": true,
-    "timestamp": 1797871105.0043254
-  },
-  "SNGS": {
-    "score": 0.82,
-    "pos_words": 15,
-    "neg_words": 1,
-    "posts_analyzed": 29,
-    "has_recent_posts": true,
-    "timestamp": 1797871106.3452115
-  },
-  "SNGSP": {
-    "score": 0.0,
-    "pos_words": 0,
-    "neg_words": 0,
-    "posts_analyzed": 10,
-    "has_recent_posts": true,
-    "timestamp": 1797871107.4368315
-  },
-  "SOFL": {
-    "score": 0.74,
-    "pos_words": 16,
-    "neg_words": 2,
-    "posts_analyzed": 29,
-    "has_recent_posts": true,
-    "timestamp": 1797871108.878016
-  },
-  "SVCB": {
-    "score": 0.36,
-    "pos_words": 7,
-    "neg_words": 3,
-    "posts_analyzed": 29,
-    "has_recent_posts": true,
-    "timestamp": 1797871110.8334613
-  },
-  "T": {
     "score": 0.17,
     "pos_words": 10,
     "neg_words": 7,
     "posts_analyzed": 29,
     "has_recent_posts": true,
-    "timestamp": 1797871112.086645
+    "timestamp": 1797895600.5917742
   },
-  "TATN": {
-    "score": 0.31,
-    "pos_words": 10,
-    "neg_words": 5,
-    "posts_analyzed": 29,
-    "has_recent_posts": true,
-    "timestamp": 1797871113.6404817
-  },
-  "TRMK": {
-    "score": -0.3,
-    "pos_words": 3,
+  "AFLT": {
+    "score": 0.64,
+    "pos_words": 29,
     "neg_words": 6,
     "posts_analyzed": 29,
     "has_recent_posts": true,
-    "timestamp": 1797871117.1773374
+    "timestamp": 1797895602.084571
   },
-  "TRNFP": {
-    "score": 0.77,
-    "pos_words": 19,
-    "neg_words": 2,
+  "ALRS": {
+    "score": 0.0,
+    "pos_words": 11,
+    "neg_words": 11,
+    "posts_analyzed": 29,
+    "has_recent_posts": true,
+    "timestamp": 1797895603.5649946
+  },
+  "AQUA": {
+    "score": 0.24,
+    "pos_words": 10,
+    "neg_words": 6,
     "posts_analyzed": 28,
     "has_recent_posts": true,
-    "timestamp": 1797871118.567207
+    "timestamp": 1797895605.066165
   },
-  "UGLD": {
+  "ASTR": {
+    "score": 0.56,
+    "pos_words": 12,
+    "neg_words": 3,
+    "posts_analyzed": 29,
+    "has_recent_posts": true,
+    "timestamp": 1797895606.5599334
+  },
+  "BANE": {
+    "score": 0.84,
+    "pos_words": 17,
+    "neg_words": 1,
+    "posts_analyzed": 29,
+    "has_recent_posts": true,
+    "timestamp": 1797895607.9609718
+  },
+  "BELU": {
     "score": 0.0,
     "pos_words": 4,
     "neg_words": 4,
-    "posts_analyzed": 20,
+    "posts_analyzed": 14,
     "has_recent_posts": true,
-    "timestamp": 1797871121.223242
+    "timestamp": 1797895610.4958675
   },
-  "UPRO": {
-    "score": 0.29,
-    "pos_words": 4,
-    "neg_words": 2,
-    "posts_analyzed": 11,
-    "has_recent_posts": true,
-    "timestamp": 1797871122.3653252
-  },
-  "VKCO": {
-    "score": 0.46,
-    "pos_words": 9,
-    "neg_words": 3,
-    "posts_analyzed": 29,
-    "has_recent_posts": true,
-    "timestamp": 1797871123.5140913
-  },
-  "VTBR": {
+  "BSPB": {
     "score": 0.5,
-    "pos_words": 10,
+    "pos_words": 31,
+    "neg_words": 10,
+    "posts_analyzed": 28,
+    "has_recent_posts": true,
+    "timestamp": 1797895611.9870994
+  },
+  "CBOM": {
+    "score": 0.58,
+    "pos_words": 9,
+    "neg_words": 2,
+    "posts_analyzed": 17,
+    "has_recent_posts": true,
+    "timestamp": 1797895613.4390373
+  },
+  "CHMF": {
+    "score": 0.15,
+    "pos_words": 7,
+    "neg_words": 5,
+    "posts_analyzed": 29,
+    "has_recent_posts": true,
+    "timestamp": 1797895614.7861142
+  },
+  "CNRU": {
+    "score": 0.59,
+    "pos_words": 13,
     "neg_words": 3,
     "posts_analyzed": 29,
     "has_recent_posts": true,
-    "timestamp": 1797871124.6313639
+    "timestamp": 1797895617.7293413
   },
-  "WUSH": {
-    "score": 0.06,
-    "pos_words": 17,
-    "neg_words": 15,
+  "DATA": {
+    "score": 0.28,
+    "pos_words": 20,
+    "neg_words": 11,
     "posts_analyzed": 29,
     "has_recent_posts": true,
-    "timestamp": 1797871126.3428118
+    "timestamp": 1797895619.686509
   },
-  "X5": {
+  "DIAS": {
+    "score": 0.58,
+    "pos_words": 9,
+    "neg_words": 2,
+    "posts_analyzed": 29,
+    "has_recent_posts": true,
+    "timestamp": 1797895621.1844656
+  },
+  "DOMRF": {
+    "score": 0.71,
+    "pos_words": 14,
+    "neg_words": 2,
+    "posts_analyzed": 29,
+    "has_recent_posts": true,
+    "timestamp": 1797895622.9375598
+  },
+  "ENPG": {
+    "score": 0.0,
+    "pos_words": 3,
+    "neg_words": 3,
+    "posts_analyzed": 16,
+    "has_recent_posts": true,
+    "timestamp": 1797895624.537007
+  },
+  "FEES": {
+    "score": 0.42,
+    "pos_words": 8,
+    "neg_words": 3,
+    "posts_analyzed": 28,
+    "has_recent_posts": true,
+    "timestamp": 1797895626.0304432
+  },
+  "FLOT": {
+    "score": -0.4,
+    "pos_words": 4,
+    "neg_words": 10,
+    "posts_analyzed": 29,
+    "has_recent_posts": true,
+    "timestamp": 1797895627.4208539
+  },
+  "GAZP": {
+    "score": 0.0,
+    "pos_words": 4,
+    "neg_words": 4,
+    "posts_analyzed": 29,
+    "has_recent_posts": true,
+    "timestamp": 1797895629.035513
+  },
+  "HEAD": {
+    "score": 0.57,
+    "pos_words": 16,
+    "neg_words": 4,
+    "posts_analyzed": 29,
+    "has_recent_posts": true,
+    "timestamp": 1797895630.5112572
+  },
+  "HYDR": {
+    "score": 0.37,
+    "pos_words": 18,
+    "neg_words": 8,
+    "posts_analyzed": 29,
+    "has_recent_posts": true,
+    "timestamp": 1797895631.9934742
+  },
+  "IRAO": {
+    "score": 0.47,
+    "pos_words": 29,
+    "neg_words": 10,
+    "posts_analyzed": 29,
+    "has_recent_posts": true,
+    "timestamp": 1797895633.432955
+  },
+  "IVAT": {
+    "score": 0.67,
+    "pos_words": 7,
+    "neg_words": 1,
+    "posts_analyzed": 16,
+    "has_recent_posts": true,
+    "timestamp": 1797895634.8977425
+  },
+  "LKOH": {
+    "score": 0.38,
+    "pos_words": 5,
+    "neg_words": 2,
+    "posts_analyzed": 29,
+    "has_recent_posts": true,
+    "timestamp": 1797895636.5217001
+  },
+  "MAGN": {
+    "score": -0.24,
+    "pos_words": 6,
+    "neg_words": 10,
+    "posts_analyzed": 29,
+    "has_recent_posts": true,
+    "timestamp": 1797895637.8762686
+  },
+  "MDMG": {
+    "score": 0.57,
+    "pos_words": 5,
+    "neg_words": 1,
+    "posts_analyzed": 14,
+    "has_recent_posts": true,
+    "timestamp": 1797895639.3496883
+  },
+  "MGNT": {
+    "score": 0.05,
+    "pos_words": 10,
+    "neg_words": 9,
+    "posts_analyzed": 29,
+    "has_recent_posts": true,
+    "timestamp": 1797895640.7418613
+  },
+  "MOEX": {
+    "score": 0.58,
+    "pos_words": 20,
+    "neg_words": 5,
+    "posts_analyzed": 29,
+    "has_recent_posts": true,
+    "timestamp": 1797895642.087684
+  },
+  "MTLR": {
     "score": 0.35,
     "pos_words": 15,
     "neg_words": 7,
     "posts_analyzed": 29,
     "has_recent_posts": true,
-    "timestamp": 1797871127.6483908
+    "timestamp": 1797895643.6004848
   },
-  "YDEX": {
+  "MTSS": {
+    "score": 0.52,
+    "pos_words": 17,
+    "neg_words": 5,
+    "posts_analyzed": 29,
+    "has_recent_posts": true,
+    "timestamp": 1797895645.0779874
+  },
+  "NLMK": {
+    "score": -0.07,
+    "pos_words": 6,
+    "neg_words": 7,
+    "posts_analyzed": 22,
+    "has_recent_posts": true,
+    "timestamp": 1797895646.5844111
+  },
+  "NMTP": {
+    "score": 0.29,
+    "pos_words": 4,
+    "neg_words": 2,
+    "posts_analyzed": 17,
+    "has_recent_posts": true,
+    "timestamp": 1797895647.9899604
+  },
+  "NVTK": {
+    "score": 0.58,
+    "pos_words": 9,
+    "neg_words": 2,
+    "posts_analyzed": 29,
+    "has_recent_posts": true,
+    "timestamp": 1797895649.5209105
+  },
+  "OZON": {
+    "score": 0.45,
+    "pos_words": 14,
+    "neg_words": 5,
+    "posts_analyzed": 29,
+    "has_recent_posts": true,
+    "timestamp": 1797895650.9633348
+  },
+  "OZPH": {
+    "score": 0.59,
+    "pos_words": 25,
+    "neg_words": 6,
+    "posts_analyzed": 29,
+    "has_recent_posts": true,
+    "timestamp": 1797895652.33773
+  },
+  "PHOR": {
+    "score": 0.31,
+    "pos_words": 10,
+    "neg_words": 5,
+    "posts_analyzed": 29,
+    "has_recent_posts": true,
+    "timestamp": 1797895653.7493367
+  },
+  "PIKK": {
+    "score": 0.73,
+    "pos_words": 9,
+    "neg_words": 1,
+    "posts_analyzed": 19,
+    "has_recent_posts": true,
+    "timestamp": 1797895655.075572
+  },
+  "PLZL": {
+    "score": 0.22,
+    "pos_words": 16,
+    "neg_words": 10,
+    "posts_analyzed": 28,
+    "has_recent_posts": true,
+    "timestamp": 1797895656.578874
+  },
+  "POSI": {
+    "score": 0.24,
+    "pos_words": 10,
+    "neg_words": 6,
+    "posts_analyzed": 29,
+    "has_recent_posts": true,
+    "timestamp": 1797895658.090178
+  },
+  "PRMD": {
     "score": 0.69,
     "pos_words": 24,
     "neg_words": 4,
     "posts_analyzed": 29,
     "has_recent_posts": true,
-    "timestamp": 1797871129.7256432
+    "timestamp": 1797895659.4974062
+  },
+  "RAGR": {
+    "score": 0.58,
+    "pos_words": 9,
+    "neg_words": 2,
+    "posts_analyzed": 28,
+    "has_recent_posts": true,
+    "timestamp": 1797895660.924949
+  },
+  "RENI": {
+    "score": 0.44,
+    "pos_words": 6,
+    "neg_words": 2,
+    "posts_analyzed": 29,
+    "has_recent_posts": true,
+    "timestamp": 1797895662.7695482
+  },
+  "RNFT": {
+    "score": 0.0,
+    "pos_words": 9,
+    "neg_words": 9,
+    "posts_analyzed": 25,
+    "has_recent_posts": true,
+    "timestamp": 1797895664.2301767
+  },
+  "ROSN": {
+    "score": 0.5,
+    "pos_words": 10,
+    "neg_words": 3,
+    "posts_analyzed": 29,
+    "has_recent_posts": true,
+    "timestamp": 1797895665.7452047
+  },
+  "RTKM": {
+    "score": 0.42,
+    "pos_words": 8,
+    "neg_words": 3,
+    "posts_analyzed": 29,
+    "has_recent_posts": true,
+    "timestamp": 1797895667.1286087
+  },
+  "RUAL": {
+    "score": 0.19,
+    "pos_words": 12,
+    "neg_words": 8,
+    "posts_analyzed": 29,
+    "has_recent_posts": true,
+    "timestamp": 1797895668.6038973
+  },
+  "SBER": {
+    "score": 0.59,
+    "pos_words": 17,
+    "neg_words": 4,
+    "posts_analyzed": 29,
+    "has_recent_posts": true,
+    "timestamp": 1797895670.3310597
+  },
+  "SELG": {
+    "score": -0.06,
+    "pos_words": 8,
+    "neg_words": 9,
+    "posts_analyzed": 28,
+    "has_recent_posts": true,
+    "timestamp": 1797895672.876473
+  },
+  "SFIN": {
+    "score": -0.15,
+    "pos_words": 5,
+    "neg_words": 7,
+    "posts_analyzed": 12,
+    "has_recent_posts": true,
+    "timestamp": 1797895674.3715045
+  },
+  "SGZH": {
+    "score": 0.25,
+    "pos_words": 7,
+    "neg_words": 4,
+    "posts_analyzed": 29,
+    "has_recent_posts": true,
+    "timestamp": 1797895675.860605
+  },
+  "SIBN": {
+    "score": 0.61,
+    "pos_words": 22,
+    "neg_words": 5,
+    "posts_analyzed": 29,
+    "has_recent_posts": true,
+    "timestamp": 1797895677.3329954
+  },
+  "SMLT": {
+    "score": -0.25,
+    "pos_words": 7,
+    "neg_words": 12,
+    "posts_analyzed": 28,
+    "has_recent_posts": true,
+    "timestamp": 1797895678.7328951
+  },
+  "SNGS": {
+    "score": 0.74,
+    "pos_words": 16,
+    "neg_words": 2,
+    "posts_analyzed": 29,
+    "has_recent_posts": true,
+    "timestamp": 1797895680.2413554
+  },
+  "SNGSP": {
+    "score": 0.0,
+    "pos_words": 2,
+    "neg_words": 2,
+    "posts_analyzed": 10,
+    "has_recent_posts": true,
+    "timestamp": 1797895681.6216824
+  },
+  "SOFL": {
+    "score": 0.67,
+    "pos_words": 17,
+    "neg_words": 3,
+    "posts_analyzed": 29,
+    "has_recent_posts": true,
+    "timestamp": 1797895683.0133486
+  },
+  "SVCB": {
+    "score": 0.31,
+    "pos_words": 8,
+    "neg_words": 4,
+    "posts_analyzed": 29,
+    "has_recent_posts": true,
+    "timestamp": 1797895684.3799949
+  },
+  "T": {
+    "score": 0.15,
+    "pos_words": 11,
+    "neg_words": 8,
+    "posts_analyzed": 29,
+    "has_recent_posts": true,
+    "timestamp": 1797895685.8430924
+  },
+  "TATN": {
+    "score": 0.28,
+    "pos_words": 11,
+    "neg_words": 6,
+    "posts_analyzed": 29,
+    "has_recent_posts": true,
+    "timestamp": 1797895687.4029322
+  },
+  "TRMK": {
+    "score": -0.18,
+    "pos_words": 4,
+    "neg_words": 6,
+    "posts_analyzed": 29,
+    "has_recent_posts": true,
+    "timestamp": 1797895693.581414
+  },
+  "TRNFP": {
+    "score": 0.71,
+    "pos_words": 20,
+    "neg_words": 3,
+    "posts_analyzed": 28,
+    "has_recent_posts": true,
+    "timestamp": 1797895696.2157805
+  },
+  "UGLD": {
+    "score": 0.0,
+    "pos_words": 5,
+    "neg_words": 5,
+    "posts_analyzed": 21,
+    "has_recent_posts": true,
+    "timestamp": 1797895699.1953785
+  },
+  "UPRO": {
+    "score": 0.22,
+    "pos_words": 5,
+    "neg_words": 3,
+    "posts_analyzed": 11,
+    "has_recent_posts": true,
+    "timestamp": 1797895700.5570345
+  },
+  "VKCO": {
+    "score": 0.4,
+    "pos_words": 10,
+    "neg_words": 4,
+    "posts_analyzed": 29,
+    "has_recent_posts": true,
+    "timestamp": 1797895702.1105413
+  },
+  "VTBR": {
+    "score": 0.06,
+    "pos_words": 9,
+    "neg_words": 8,
+    "posts_analyzed": 29,
+    "has_recent_posts": true,
+    "timestamp": 1797895704.690677
+  },
+  "WUSH": {
+    "score": 0.0,
+    "pos_words": 14,
+    "neg_words": 14,
+    "posts_analyzed": 29,
+    "has_recent_posts": true,
+    "timestamp": 1797895706.8091595
+  },
+  "X5": {
+    "score": 0.32,
+    "pos_words": 16,
+    "neg_words": 8,
+    "posts_analyzed": 29,
+    "has_recent_posts": true,
+    "timestamp": 1797895708.2200847
+  },
+  "YDEX": {
+    "score": 0.65,
+    "pos_words": 25,
+    "neg_words": 5,
+    "posts_analyzed": 29,
+    "has_recent_posts": true,
+    "timestamp": 1797895709.5708303
   },
   "AKFB": {
     "score": 0.0,
@@ -936,35 +936,35 @@
     "timestamp": 1795215493.0372214
   },
   "CIAN": {
-    "score": 0.71,
-    "pos_words": 14,
-    "neg_words": 2,
+    "score": 0.59,
+    "pos_words": 13,
+    "neg_words": 3,
     "posts_analyzed": 29,
     "has_recent_posts": true,
-    "timestamp": 1797871041.688631
+    "timestamp": 1797895616.2834709
   },
   "TCSG": {
-    "score": 0.17,
-    "pos_words": 10,
-    "neg_words": 7,
+    "score": 0.15,
+    "pos_words": 11,
+    "neg_words": 8,
     "posts_analyzed": 29,
     "has_recent_posts": true,
-    "timestamp": 1797871115.8011668
+    "timestamp": 1797895692.111239
   },
   "UGC": {
     "score": 0.0,
-    "pos_words": 4,
-    "neg_words": 4,
-    "posts_analyzed": 20,
+    "pos_words": 5,
+    "neg_words": 5,
+    "posts_analyzed": 21,
     "has_recent_posts": true,
-    "timestamp": 1797871119.7970095
+    "timestamp": 1797895697.766992
   },
   "YNDX": {
-    "score": 0.69,
-    "pos_words": 24,
-    "neg_words": 4,
+    "score": 0.65,
+    "pos_words": 25,
+    "neg_words": 5,
     "posts_analyzed": 29,
     "has_recent_posts": true,
-    "timestamp": 1797871131.1387365
+    "timestamp": 1797895712.8671618
   }
 }
